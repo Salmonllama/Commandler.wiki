@@ -1,0 +1,42 @@
+Below you will find an example command using Commandler.
+***
+`
+package org.crabcraft.fsbot.commands;
+
+import java.util.Arrays;
+import java.util.List;
+
+import org.crabcraft.Commandler.Command;
+import org.javacord.api.event.message.MessageCreateEvent;
+
+class ExampleCommand extends Command {
+    @Override
+    public String Name() { return "Example Command"; }
+    @Override
+    public List<String> Aliases() { return Arrays.asList("example", "ex"); }
+    @Override
+    public String Description() { return "An example command"; }
+    @Override
+    public String Usage() { return "example <arguments>"; }
+    @Override
+    public String Permission() { return "none"; }
+    @Override
+    public String Category() { return "Example Commands"; }
+
+    @Override
+    public void onCommand(MessageCreateEvent event, String[] args) {
+        String response;
+
+        if (args.length > 0) {
+            response = String.join(" ", args);
+
+            sendResponse(event, response);
+            return;
+        }
+
+        response = "Welcome to the Commandler framework!";
+        sendResponse(event, response);
+        return;
+    }
+}
+`
