@@ -9,7 +9,7 @@ import java.util.List;
 import org.crabcraft.Commandler.Command;
 import org.javacord.api.event.message.MessageCreateEvent;
 
-class ExampleCommand extends Command {
+public class ExampleCommand extends Command {
     @Override
     public String Name() { return "Example Command"; }
     @Override
