@@ -1,6 +1,6 @@
 Below you will find an example command using Commandler.
 ***
-```
+```java
 package org.crabcraft.fsbot.commands;
 
 import java.util.Arrays;
