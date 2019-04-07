@@ -1,12 +1,12 @@
 Below you will find an example command using Commandler.
 ***
 ```java
-package org.crabcraft.exampleBot.commands;
+package studio.spiderling.exampleBot.commands;
 
 import java.util.Arrays;
 import java.util.List;
 
-import org.crabcraft.Commandler.Command;
+import studio.spiderling.Commandler.Command;
 import org.javacord.api.event.message.MessageCreateEvent;
 
 public class ExampleCommand extends Command {
