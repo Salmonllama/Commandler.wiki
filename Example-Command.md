@@ -30,13 +30,12 @@ public class ExampleCommand extends Command {
         if (args.length > 0) {
             response = String.join(" ", args);
 
-            sendResponse(event, response);
+            sendResponse(response);
             return;
         }
 
         response = "Welcome to the Commandler framework!";
-        sendResponse(event, response);
-        return;
+        sendResponse(response);
     }
 }
 ```
