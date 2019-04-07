@@ -19,7 +19,7 @@ public class ExampleCommand extends Command {
     @Override
     public String Usage() { return "example <arguments>"; }
     @Override
-    public String Permission() { return "none"; }
+    public List<String> Permissions() { return Arrays.asList("none", "READ_MESSAGES", "BOT_OWNER"); }
     @Override
     public String Category() { return "Example Commands"; }
 
